@@ -1,6 +1,6 @@
 {
-  "appId": "com.greentheorystudio.symbiota.mobile.checklist",
-  "appName": "Green Theory Studios Symbiota Mobile Checklist",
+  "appId": "[enter.unique.app.id.for.app]",
+  "appName": "[Enter app name/title here which will appear in app stores]",
   "webDir": "www",
   "server": {
     "androidScheme": "https",
