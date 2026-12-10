@@ -1,9 +1,9 @@
 {
-  "name": "gts-symbiota-mobile-checklist",
+  "name": "[enter-unique-app-name-for-app-filing-here-in-kebab-case]",
   "version": "0.0.1",
-  "description": "A Quasar Project",
-  "productName": "Green Theory Studio's Symbiota Mobile Checklist",
-  "author": "Ben Brandt <ben@greentheorystudio.com>",
+  "description": "[Enter app description here which will appear in app stores]",
+  "productName": "[Enter app name/title here which will appear in app stores]",
+  "author": "[Enter app author here in the format: first-name last-name <email-address>]",
   "type": "module",
   "private": true,
   "scripts": {
