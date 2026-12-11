@@ -2,6 +2,7 @@
   "appId": "[enter.unique.app.id.for.app]",
   "appName": "[Enter app name/title here which will appear in app stores]",
   "webDir": "www",
+  "portalBaseUrl": "[Base URL for Symbiota portal app is to be paired with]",
   "server": {
     "androidScheme": "https",
     "url": "http://192.168.5.153:9500"

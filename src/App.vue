@@ -2,9 +2,10 @@
     <router-view />
 </template>
 <script setup lang="ts">
-import {ref, onMounted, provide} from 'vue';
+import { ref, onMounted, provide } from 'vue';
 import { Capacitor } from '@capacitor/core';
 import { JeepSqlite } from 'jeep-sqlite/dist/components/jeep-sqlite';
+import capConfig from '../src-capacitor/capacitor.config.json';
 
 import { createDirectory, getFolderContents } from 'src/hooks/core';
 
@@ -12,7 +13,7 @@ import { useChecklistStore } from 'stores/checklist';
 import { useChecklistRemoteStore } from 'stores/checklist-remote';
 import { useDatabaseStore } from 'stores/database';
 
-const portalBaseUrl = 'https://www.cal-ibis.org';
+const portalBaseUrl = capConfig.portalBaseUrl;
 
 const checklistStore = useChecklistStore();
 const checklistRemoteStore = useChecklistRemoteStore();
