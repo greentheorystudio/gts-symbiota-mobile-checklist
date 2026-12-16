@@ -5,7 +5,7 @@
             <q-resize-observer @resize="setHeaderSize" />
             <q-toolbar>
                 <q-toolbar-title class="text-h6 text-bold">
-                    Channel Islands Flora
+                    {{ appTitle }}
                 </q-toolbar-title>
                 <div class="row q-gutter-sm">
                     <q-btn v-if="remoteConnectionEstablished" dense round icon="download_for_offline" aria-label="Download" @click="showDownloadPopup = true" />
@@ -110,6 +110,8 @@
 <script setup>
 import { computed, onMounted, provide, ref, watch } from 'vue';
 
+import appConfig from './../../package.json';
+
 import { useChecklistStore } from '@/stores/checklist';
 import { useChecklistRemoteStore } from '@/stores/checklist-remote';
 
@@ -129,6 +131,7 @@ import taxonProfilePopup from '@/components/popups/taxonProfilePopup.vue';
 const checklistStore = useChecklistStore();
 const checklistRemoteStore = useChecklistRemoteStore();
 
+const appTitle = ref(appConfig.productName);
 const checklistArr = computed(() => checklistStore.getChecklistArr);
 const checklistId = computed(() => checklistStore.getChecklistId);
 const checklistInfoData = ref(null);
