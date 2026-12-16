@@ -18,8 +18,10 @@
     "build:ios": "quasar build -m capacitor -T ios --ide",
     "build:android": "quasar build -m capacitor -T android --ide",
     "copy:sql:wasm": "copyfiles -u 3 node_modules/sql.js/dist/sql-wasm.wasm public/assets",
+    "copy:capacitor:package:json": "node -e \"require('fs').copyFileSync('src-capacitor/package_template.json', 'src-capacitor/package.json')\"",
+    "install:capacitor:packages": "npm install --prefix src-capacitor",
     "remove:sql:wasm": "rimraf public/assets/sql-wasm.wasm",
-    "postinstall": "quasar prepare"
+    "postinstall": "npm run copy:capacitor:package:json && node sync-package-json.js && quasar prepare && npm run install:capacitor:packages"
   },
   "dependencies": {
     "@capacitor-community/sqlite": "^7.0.0",
