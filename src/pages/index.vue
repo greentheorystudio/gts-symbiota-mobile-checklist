@@ -30,10 +30,10 @@
 <script setup>
 import {computed, inject, ref} from 'vue';
 
-import { useChecklistStore } from 'src/stores/checklist';
-import { useChecklistRemoteStore } from 'src/stores/checklist-remote';
+import { useChecklistStore } from '@/stores/checklist';
+import { useChecklistRemoteStore } from '@/stores/checklist-remote';
 
-import checklistModule from 'src/components/layout/checklistModule.vue';
+import checklistModule from '@/components/layout/checklistModule.vue';
 
 const checklistStore = useChecklistStore();
 const checklistRemoteStore = useChecklistRemoteStore();

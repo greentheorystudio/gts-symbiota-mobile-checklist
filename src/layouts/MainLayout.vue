@@ -110,21 +110,21 @@
 <script setup>
 import { computed, onMounted, provide, ref, watch } from 'vue';
 
-import { useChecklistStore } from 'src/stores/checklist';
-import { useChecklistRemoteStore } from 'src/stores/checklist-remote';
+import { useChecklistStore } from '@/stores/checklist';
+import { useChecklistRemoteStore } from '@/stores/checklist-remote';
 
-import checkboxInputElement from 'src/components/input-elements/checkboxInputElement.vue';
-import selectorInputElement from 'src/components/input-elements/selectorInputElement.vue';
-import singleScientificCommonNameAutoComplete from 'src/components/input-elements/singleScientificCommonNameAutoComplete.vue';
+import checkboxInputElement from '@/components/input-elements/checkboxInputElement.vue';
+import selectorInputElement from '@/components/input-elements/selectorInputElement.vue';
+import singleScientificCommonNameAutoComplete from '@/components/input-elements/singleScientificCommonNameAutoComplete.vue';
 
-import identificationKeyModule from 'src/components/layout/identificationKeyModule.vue';
+import identificationKeyModule from '@/components/layout/identificationKeyModule.vue';
 
-import appInformationPopup from 'src/components/popups/appInformationPopup.vue';
-import appManagementPopup from 'src/components/popups/appManagementPopup.vue';
-import checklistDownloadPopup from 'src/components/popups/checklistDownloadPopup.vue';
-import checklistFlashcardsPopup from 'src/components/popups/checklistFlashcardsPopup.vue';
-import checklistInformationPopup from 'src/components/popups/checklistInformationPopup.vue';
-import taxonProfilePopup from 'src/components/popups/taxonProfilePopup.vue';
+import appInformationPopup from '@/components/popups/appInformationPopup.vue';
+import appManagementPopup from '@/components/popups/appManagementPopup.vue';
+import checklistDownloadPopup from '@/components/popups/checklistDownloadPopup.vue';
+import checklistFlashcardsPopup from '@/components/popups/checklistFlashcardsPopup.vue';
+import checklistInformationPopup from '@/components/popups/checklistInformationPopup.vue';
+import taxonProfilePopup from '@/components/popups/taxonProfilePopup.vue';
 
 const checklistStore = useChecklistStore();
 const checklistRemoteStore = useChecklistRemoteStore();

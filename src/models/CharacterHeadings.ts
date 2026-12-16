@@ -1,6 +1,6 @@
 import { capSQLiteChanges, DBSQLiteValues, SQLiteDBConnection } from '@capacitor-community/sqlite';
 
-import { escapeSqlSingleQuotes } from 'src/hooks/core';
+import { escapeSqlSingleQuotes } from '@/hooks/core';
 
 export interface CharacterHeadingsInterface {
     createCharacterHeading(db: SQLiteDBConnection | undefined, characterHeading: any): Promise<capSQLiteChanges | undefined>;

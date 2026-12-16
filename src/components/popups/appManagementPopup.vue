@@ -48,13 +48,13 @@ import {
     hideWorking,
     showNotification,
     showWorking
-} from 'src/hooks/core';
+} from '@/hooks/core';
 
-import { useChecklistStore } from 'src/stores/checklist';
-import { useChecklistRemoteStore } from 'src/stores/checklist-remote';
-import { useDatabaseStore } from 'stores/database';
+import { useChecklistStore } from '@/stores/checklist';
+import { useChecklistRemoteStore } from '@/stores/checklist-remote';
+import { useDatabaseStore } from '@/stores/database';
 
-import confirmationPopup from 'src/components/input-elements/confirmationPopup.vue';
+import confirmationPopup from '@/components/input-elements/confirmationPopup.vue';
 
 const checklistStore = useChecklistStore();
 const checklistRemoteStore = useChecklistRemoteStore();

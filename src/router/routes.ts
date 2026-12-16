@@ -3,14 +3,14 @@ import type { RouteRecordRaw } from 'vue-router';
 const routes: RouteRecordRaw[] = [
     {
         path: '/',
-        component: () => import('layouts/MainLayout.vue'),
+        component: () => import('@/layouts/MainLayout.vue'),
         children: [
-            { path: '', component: () => import('pages/MainPage.vue') }
+            { path: '', component: () => import('@/pages/index.vue') }
         ],
     },
     {
         path: '/:catchAll(.*)*',
-        component: () => import('pages/ErrorNotFound.vue'),
+        component: () => import('@/pages/ErrorNotFound.vue'),
     },
 ];
 

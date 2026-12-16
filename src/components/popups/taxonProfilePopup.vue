@@ -68,7 +68,7 @@
 <script setup>
 import {computed, onMounted, ref, toRefs, watch} from 'vue';
 
-import { useChecklistStore } from 'src/stores/checklist';
+import { useChecklistStore } from '@/stores/checklist';
 
 const checklistStore = useChecklistStore();
 

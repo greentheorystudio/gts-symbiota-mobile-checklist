@@ -11,10 +11,10 @@ import {
     fileFolderExists,
     getFileContents, moveFile,
     writeFile
-} from 'src/hooks/core';
+} from '@/hooks/core';
 
-import { DatabaseSchemaStatements } from 'src/updates/database.schema';
-import { DatabaseUpdateStatements } from '../updates/database.statements';
+import { DatabaseSchemaStatements } from '@/updates/database.schema';
+import { DatabaseUpdateStatements } from '@/updates/database.statements';
 
 export const useDatabaseStore = defineStore('database', () => {
     const databaseConnection: Ref<SQLiteDBConnection | undefined> = ref(undefined);

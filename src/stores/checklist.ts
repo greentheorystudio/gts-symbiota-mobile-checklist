@@ -2,22 +2,22 @@ import { capSQLiteChanges } from '@capacitor-community/sqlite';
 import { defineStore } from 'pinia';
 import { computed, ref, Ref } from 'vue';
 
-import { deleteChecklistImageDirectory, getImageBase64UriStr } from 'src/hooks/core';
+import { deleteChecklistImageDirectory, getImageBase64UriStr } from '@/hooks/core';
 
-import CharacterHeadings from 'src/models/CharacterHeadings';
-import CharacterStates from 'src/models/CharacterStates';
-import Characters from 'src/models/Characters';
-import ChecklistImages from 'src/models/ChecklistImages';
-import ChecklistMapImages from 'src/models/ChecklistMapImages';
-import Checklists from './../models/Checklists';
-import ChecklistTaxa from 'src/models/ChecklistTaxa';
+import CharacterHeadings from '@/models/CharacterHeadings';
+import CharacterStates from '@/models/CharacterStates';
+import Characters from '@/models/Characters';
+import ChecklistImages from '@/models/ChecklistImages';
+import ChecklistMapImages from '@/models/ChecklistMapImages';
+import Checklists from '@/models/Checklists';
+import ChecklistTaxa from '@/models/ChecklistTaxa';
 
-import { ChecklistImageInterface } from 'src/interfaces/ChecklistImageInterface';
-import { ChecklistInterface } from 'src/interfaces/ChecklistInterface';
-import { ChecklistMapImageInterface } from 'src/interfaces/ChecklistMapImageInterface';
-import { ChecklistTaxonInterface } from 'src/interfaces/ChecklistTaxonInterface';
+import { ChecklistImageInterface } from '@/interfaces/ChecklistImageInterface';
+import { ChecklistInterface } from '@/interfaces/ChecklistInterface';
+import { ChecklistMapImageInterface } from '@/interfaces/ChecklistMapImageInterface';
+import { ChecklistTaxonInterface } from '@/interfaces/ChecklistTaxonInterface';
 
-import { useDatabaseStore } from 'stores/database';
+import { useDatabaseStore } from '@/stores/database';
 
 export const useChecklistStore = defineStore('checklist', () => {
     const databaseStore = useDatabaseStore();

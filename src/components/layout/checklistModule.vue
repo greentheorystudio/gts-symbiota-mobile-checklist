@@ -72,10 +72,10 @@
 <script setup>
 import { computed, inject, ref, watch } from 'vue';
 
-import { useChecklistStore } from 'src/stores/checklist';
+import { useChecklistStore } from '@/stores/checklist';
 
-import taxaImageDisplayModule from 'src/components/layout/taxaImageDisplayModule.vue';
-import taxaListDisplayModule from 'src/components/layout/taxaListDisplayModule.vue';
+import taxaImageDisplayModule from '@/components/layout/taxaImageDisplayModule.vue';
+import taxaListDisplayModule from '@/components/layout/taxaListDisplayModule.vue';
 
 const checklistStore = useChecklistStore();
 
