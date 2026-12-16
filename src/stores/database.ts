@@ -9,7 +9,7 @@ import { ComputedRef, ref, Ref, computed } from 'vue';
 import {
     deleteFile,
     fileFolderExists,
-    getFileContents, moveFile,
+    getFileContents,
     writeFile
 } from '@/hooks/core';
 

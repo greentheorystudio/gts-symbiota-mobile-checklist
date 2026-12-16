@@ -28,7 +28,7 @@
     </q-page>
 </template>
 <script setup>
-import {computed, inject, ref} from 'vue';
+import {computed, inject} from 'vue';
 
 import { useChecklistStore } from '@/stores/checklist';
 import { useChecklistRemoteStore } from '@/stores/checklist-remote';
