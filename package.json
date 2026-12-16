@@ -1,5 +1,7 @@
 {
   "name": "channel-islands-flora",
+  "appId": "org.cal.ibis.channel.islands.flora",
+  "portalBaseUrl": "https://www.cal-ibis.org",
   "version": "0.1.1",
   "description": "Channel Islands Flora",
   "productName": "Channel Islands Flora",
@@ -16,37 +18,38 @@
     "build:ios": "quasar build -m capacitor -T ios --ide",
     "build:android": "quasar build -m capacitor -T android --ide",
     "copy:sql:wasm": "copyfiles -u 3 node_modules/sql.js/dist/sql-wasm.wasm public/assets",
+    "copy:capacitor:package:json": "node -e \"require('fs').copyFileSync('src-capacitor/package_template.json', 'src-capacitor/package.json')\"",
+    "install:capacitor:packages": "npm install --prefix src-capacitor",
     "remove:sql:wasm": "rimraf public/assets/sql-wasm.wasm",
-    "postinstall": "quasar prepare"
+    "postinstall": "npm run copy:capacitor:package:json && node sync-package-json.js && quasar prepare && npm run install:capacitor:packages"
   },
   "dependencies": {
     "@capacitor-community/sqlite": "^7.0.0",
-    "@capacitor/core": "^7.0.0",
-    "@capacitor/file-transfer": "^1.0.0",
-    "@capacitor/filesystem": "^7.1.1",
-    "@capacitor/toast": "^7.0.1",
-    "@ionic/pwa-elements": "^3.3.0",
-    "@quasar/extras": "^1.17.0",
+    "@capacitor/core": "^9.2.0",
+    "@capacitor/file-transfer": "^3.0.0",
+    "@capacitor/filesystem": "^9.0.0",
+    "@capacitor/toast": "^9.0.2",
+    "@ionic/pwa-elements": "^3.4.0",
+    "@quasar/extras": "^2.1.0",
     "jeep-sqlite": "^2.8.0",
-    "jszip": "^3.10.1",
-    "pinia": "^3.0.4",
-    "quasar": "^2.18.6",
+    "jszip": "^3.10.2",
+    "pinia": "^4.0.2",
+    "quasar": "^2.36.0",
     "sql.js": "1.12.0",
-    "vue": "^3.5.26",
-    "vue-router": "^4.6.4"
+    "vue": "^3.5.22",
+    "vue-router": "^5.0.6"
   },
   "devDependencies": {
-    "@capacitor/cli": "^7.0.0",
-    "@quasar/app-vite": "^2.4.0",
-    "@types/node": "^25.0.3",
-    "autoprefixer": "^10.4.23",
+    "@capacitor/cli": "^9.2.0",
+    "@quasar/app-vite": "^3.10.4",
+    "@types/node": "^26.6.12",
+    "autoprefixer": "^10.4.27",
     "copyfiles": "^2.4.1",
-    "rimraf": "^6.1.2",
-    "typescript": "~5.9.3"
+    "postcss": "^8.5.8",
+    "rimraf": "^6.1.4",
+    "typescript": "^7.0.2"
   },
   "engines": {
-    "node": "^28 || ^26 || ^24 || ^22 || ^20 || ^18",
-    "npm": ">= 6.13.4",
-    "yarn": ">= 1.21.1"
+    "node": ">= 26 || ^24 || ^22.12"
   }
 }
