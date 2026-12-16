@@ -1,8 +1,9 @@
 import { defineCapacitorConfig } from '@quasar/app-vite/capacitor';
+import appConfig from './../package.json' with { type: 'json' };
 
 export default defineCapacitorConfig({
-  appId: 'com.greentheorystudio.symbiota.mobile.checklist',
-  appName: 'Green Theory Studios Symbiota Mobile Checklist',
+  appId: appConfig.appId,
+  appName: appConfig.productName,
   webDir: 'www',
   server: {
     androidScheme: 'https',

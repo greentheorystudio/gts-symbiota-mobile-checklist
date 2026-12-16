@@ -5,7 +5,7 @@
 import { ref, onMounted, provide } from 'vue';
 import { Capacitor } from '@capacitor/core';
 import { JeepSqlite } from 'jeep-sqlite/dist/components/jeep-sqlite';
-import appConfig from './../app-config.json';
+import appConfig from './../package.json';
 
 import { createDirectory, getFolderContents } from './hooks/core';
 
