@@ -13,16 +13,16 @@ import {
     getFolderContents,
     moveFile,
     showWorking
-} from 'src/hooks/core';
+} from '@/hooks/core';
 
-import { useChecklistStore } from 'src/stores/checklist';
-import { useDatabaseStore } from 'stores/database';
+import { useChecklistStore } from '@/stores/checklist';
+import { useDatabaseStore } from '@/stores/database';
 
-import { ChecklistImageInterface } from 'src/interfaces/ChecklistImageInterface';
-import { ChecklistMapImageInterface } from 'src/interfaces/ChecklistMapImageInterface';
-import { ChecklistTaxonInterface } from 'src/interfaces/ChecklistTaxonInterface';
-import { RemoteChecklistInterface } from 'src/interfaces/RemoteChecklistInterface';
-import { ChecklistInterface } from "src/interfaces/ChecklistInterface";
+import { ChecklistImageInterface } from '@/interfaces/ChecklistImageInterface';
+import { ChecklistMapImageInterface } from '@/interfaces/ChecklistMapImageInterface';
+import { ChecklistTaxonInterface } from '@/interfaces/ChecklistTaxonInterface';
+import { RemoteChecklistInterface } from '@/interfaces/RemoteChecklistInterface';
+import { ChecklistInterface } from '@/interfaces/ChecklistInterface';
 
 export const useChecklistRemoteStore = defineStore('checklist-remote', () => {
     const checklistStore = useChecklistStore();

@@ -2,17 +2,18 @@
     <router-view />
 </template>
 <script setup lang="ts">
-import {ref, onMounted, provide} from 'vue';
+import { ref, onMounted, provide } from 'vue';
 import { Capacitor } from '@capacitor/core';
 import { JeepSqlite } from 'jeep-sqlite/dist/components/jeep-sqlite';
+import appConfig from './../package.json';
 
-import { createDirectory, getFolderContents } from 'src/hooks/core';
+import { createDirectory, getFolderContents } from './hooks/core';
 
-import { useChecklistStore } from 'stores/checklist';
-import { useChecklistRemoteStore } from 'stores/checklist-remote';
-import { useDatabaseStore } from 'stores/database';
+import { useChecklistStore } from './stores/checklist';
+import { useChecklistRemoteStore } from './stores/checklist-remote';
+import { useDatabaseStore } from './stores/database';
 
-const portalBaseUrl = 'https://www.cal-ibis.org';
+const portalBaseUrl = appConfig.portalBaseUrl;
 
 const checklistStore = useChecklistStore();
 const checklistRemoteStore = useChecklistRemoteStore();
@@ -67,9 +68,9 @@ async function setJeepSQLiteElement(): Promise<void> {
     const jeepEl = document.createElement('jeep-sqlite');
     document.body.appendChild(jeepEl);
     customElements.whenDefined('jeep-sqlite')
-    .then(() => {
-        return;
-    });
+        .then(() => {
+            return;
+        });
 }
 
 async function validateRootDirectory(): Promise<boolean> {

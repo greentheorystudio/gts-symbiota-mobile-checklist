@@ -32,9 +32,9 @@
 <script setup>
 import { computed } from 'vue';
 
-import { useChecklistStore } from 'src/stores/checklist';
+import { useChecklistStore } from '@/stores/checklist';
 
-import checkboxInputElement from 'src/components/input-elements/checkboxInputElement.vue';
+import checkboxInputElement from '@/components/input-elements/checkboxInputElement.vue';
 
 const checklistStore = useChecklistStore();
 

@@ -12,7 +12,7 @@
 <script setup>
 import { onMounted, ref, toRefs, watch } from 'vue';
 
-import { showNotification } from 'src/hooks/core.js';
+import { showNotification } from '@/hooks/core.js';
 
 const props = defineProps({
     acceptedTaxaOnly: {

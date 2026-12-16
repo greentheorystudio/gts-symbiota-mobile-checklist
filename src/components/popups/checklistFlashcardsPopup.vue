@@ -108,11 +108,11 @@ import { useQuasar } from 'quasar';
 import {
     hideWorking,
     showWorking
-} from 'src/hooks/core';
+} from '@/hooks/core';
 
-import { useChecklistStore } from 'src/stores/checklist';
+import { useChecklistStore } from '@/stores/checklist';
 
-import singleScientificCommonNameAutoComplete from 'src/components/input-elements/singleScientificCommonNameAutoComplete.vue';
+import singleScientificCommonNameAutoComplete from '@/components/input-elements/singleScientificCommonNameAutoComplete.vue';
 
 const checklistStore = useChecklistStore();
 

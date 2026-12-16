@@ -5,7 +5,7 @@
             <q-resize-observer @resize="setHeaderSize" />
             <q-toolbar>
                 <q-toolbar-title class="text-h6 text-bold">
-                    Channel Islands Flora
+                    {{ appTitle }}
                 </q-toolbar-title>
                 <div class="row q-gutter-sm">
                     <q-btn v-if="remoteConnectionEstablished" dense round icon="download_for_offline" aria-label="Download" @click="showDownloadPopup = true" />
@@ -110,25 +110,28 @@
 <script setup>
 import { computed, onMounted, provide, ref, watch } from 'vue';
 
-import { useChecklistStore } from 'src/stores/checklist';
-import { useChecklistRemoteStore } from 'src/stores/checklist-remote';
+import appConfig from './../../package.json';
 
-import checkboxInputElement from 'src/components/input-elements/checkboxInputElement.vue';
-import selectorInputElement from 'src/components/input-elements/selectorInputElement.vue';
-import singleScientificCommonNameAutoComplete from 'src/components/input-elements/singleScientificCommonNameAutoComplete.vue';
+import { useChecklistStore } from '@/stores/checklist';
+import { useChecklistRemoteStore } from '@/stores/checklist-remote';
 
-import identificationKeyModule from 'src/components/layout/identificationKeyModule.vue';
+import checkboxInputElement from '@/components/input-elements/checkboxInputElement.vue';
+import selectorInputElement from '@/components/input-elements/selectorInputElement.vue';
+import singleScientificCommonNameAutoComplete from '@/components/input-elements/singleScientificCommonNameAutoComplete.vue';
 
-import appInformationPopup from 'src/components/popups/appInformationPopup.vue';
-import appManagementPopup from 'src/components/popups/appManagementPopup.vue';
-import checklistDownloadPopup from 'src/components/popups/checklistDownloadPopup.vue';
-import checklistFlashcardsPopup from 'src/components/popups/checklistFlashcardsPopup.vue';
-import checklistInformationPopup from 'src/components/popups/checklistInformationPopup.vue';
-import taxonProfilePopup from 'src/components/popups/taxonProfilePopup.vue';
+import identificationKeyModule from '@/components/layout/identificationKeyModule.vue';
+
+import appInformationPopup from '@/components/popups/appInformationPopup.vue';
+import appManagementPopup from '@/components/popups/appManagementPopup.vue';
+import checklistDownloadPopup from '@/components/popups/checklistDownloadPopup.vue';
+import checklistFlashcardsPopup from '@/components/popups/checklistFlashcardsPopup.vue';
+import checklistInformationPopup from '@/components/popups/checklistInformationPopup.vue';
+import taxonProfilePopup from '@/components/popups/taxonProfilePopup.vue';
 
 const checklistStore = useChecklistStore();
 const checklistRemoteStore = useChecklistRemoteStore();
 
+const appTitle = ref(appConfig.productName);
 const checklistArr = computed(() => checklistStore.getChecklistArr);
 const checklistId = computed(() => checklistStore.getChecklistId);
 const checklistInfoData = ref(null);

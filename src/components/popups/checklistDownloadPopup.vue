@@ -49,10 +49,10 @@ import {
     hideWorking,
     showNotification,
     showWorking
-} from 'src/hooks/core';
+} from '@/hooks/core';
 
-import { useChecklistStore } from 'src/stores/checklist';
-import { useChecklistRemoteStore } from 'src/stores/checklist-remote';
+import { useChecklistStore } from '@/stores/checklist';
+import { useChecklistRemoteStore } from '@/stores/checklist-remote';
 
 const props = defineProps({
     showPopup: {
